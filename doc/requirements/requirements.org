@@ -1,0 +1,68 @@
+* MY EDITOR REQUIREMENT SPECIFICATIONS
+
+
+** PURPOSE
+1. For learn coding and design.
+2. create text editor what I need.
+
+** SPECIFICATIONS
+
+*** Start up
+
+1. program called by command line.
+
+2. input file or directory is designated as argument
+
+3. start up mode designated by argument
+
+*** Input/Output
+
+**** Input Contents.
+
+1. Plane text
+   (large file available)
+   
+2. directories 
+   
+3. binary(optional)
+
+4. keyboard input
+
+5. other (sub process) input
+   git / lsp
+
+6. startup arguments.
+
+7. configuration file.
+
+**** Output contents
+
+1. if read text(or source code), display contents of the text.
+   
+2. if read directories, display table of contents under the directories.
+   
+3. if read binary, display contents of the text as hex style.
+   
+4. line bumber and position of the contents.
+
+5. git / lsp informations.
+
+6. contents designated by configuration
+
+*** Command line Options
+
+1. '--help' : display help
+
+2. '--read-only' : open file as read-only
+
+3. '--version' : show version
+
+*** Configurations
+
+1. writen by lua script
+
+2. place in ~/.config/my_editor/init.lua
+
+*** Non functional Requirements
+
+1. startup process complete < 0.5[s]
